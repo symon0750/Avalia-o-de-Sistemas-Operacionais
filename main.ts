@@ -244,3 +244,15 @@ const tarefasRR2: RR[] = [
     new RR("TB", 4, 1),
     new RR("TC", 3, 2)
 ];
+
+// SRTF
+console.log("SRTF - Conjunto 1:", new ControleTarefas(tarefasSRTF1).executar());
+console.log("SRTF - Conjunto 2:", new ControleTarefas(tarefasSRTF2).executar());
+
+// PRIOP
+console.log("PRIOP - Conjunto 1:", new ControleTarefas(tarefasPRIOP1).executar());
+console.log("PRIOP - Conjunto 2:", new ControleTarefas(tarefasPRIOP2).executar());
+
+// RR (Quantum = 2)
+console.log("RR - Conjunto 1:", new ControleTarefas(tarefasRR1).executar(2));
+console.log("RR - Conjunto 2:", new ControleTarefas(tarefasRR2).executar(2));
