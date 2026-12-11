@@ -199,14 +199,48 @@ const tarefasRR: RR[] = [
     // new RR("t1", 5, 0)
 ];
 
+//srtf
+// Conjunto 1
+const tarefasSRTF1: SRTF[] = [
+    new SRTF("T1", 10, 5),
+    new SRTF("T2", 30, 15),
+    new SRTF("T3", 20, 10),
+    new SRTF("T4", 40, 0)
+];
 
+// Conjunto 2
+const tarefasSRTF2: SRTF[] = [
+    new SRTF("TA", 10, 0),
+    new SRTF("TB", 4, 1),
+    new SRTF("TC", 3, 2)
+];
+// priop
+// Conjunto 1
+const tarefasPRIOP1: PRIOP[] = [
+    new PRIOP("T1", 10, 5, 4),
+    new PRIOP("T2", 30, 15, 2),
+    new PRIOP("T3", 20, 10, 1),
+    new PRIOP("T4", 40, 0, 3)
+];
 
-let resultadoSRTF = new ControleTarefas(tarefasSRTF).executar();
+// Conjunto 2
+const tarefasPRIOP2: PRIOP[] = [
+    new PRIOP("TA", 10, 0, 2),
+    new PRIOP("TB", 4, 1, 3),
+    new PRIOP("TC", 3, 2, 1)
+];
+// round robin
+// Conjunto 1
+const tarefasRR1: RR[] = [
+    new RR("T1", 10, 5),
+    new RR("T2", 30, 15),
+    new RR("T3", 20, 10),
+    new RR("T4", 40, 0)
+];
 
-let resultadoPRIOP = new ControleTarefas(tarefasPRIOP).executar();
-
-let resultadoRR = new ControleTarefas(tarefasRR).executar(2);
-
-console.log("SRTF:", resultadoSRTF);
-console.log("PRIOP:", resultadoPRIOP);
-console.log("RR:", resultadoRR);
+// Conjunto 2
+const tarefasRR2: RR[] = [
+    new RR("TA", 10, 0),
+    new RR("TB", 4, 1),
+    new RR("TC", 3, 2)
+];
